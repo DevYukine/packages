@@ -241,11 +241,11 @@ jobs:
           </head>
           <body>
           <h1>packages</h1>
-          <p>Flatpak repo for <a href="https://github.com/DevYukine/rom-converto">rom-converto</a>.</p>
+          <p>Flatpak repo for software by DevYukine.</p>
           <ul>
-          <li><a href="rom-converto.flatpakref">rom-converto.flatpakref</a></li>
-          <li><a href="devyukine.flatpakrepo">devyukine.flatpakrepo</a></li>
+          <li><a href="https://github.com/DevYukine/rom-converto">rom-converto</a>: <a href="rom-converto.flatpakref">rom-converto.flatpakref</a></li>
           </ul>
+          <p>Remote: <a href="devyukine.flatpakrepo">devyukine.flatpakrepo</a></p>
           <p><a href="https://github.com/DevYukine/packages">Source and install notes</a></p>
           </body>
           </html>
