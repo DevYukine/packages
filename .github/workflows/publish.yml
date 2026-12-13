@@ -94,7 +94,7 @@ jobs:
     needs: bump
     if: needs.bump.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix:
         include:
           - arch: x86_64
@@ -113,14 +113,18 @@ jobs:
           ref: ${{ needs.bump.outputs.sha }}
           persist-credentials: false
 
-      - uses: flatpak/flatpak-github-actions/flatpak-builder@79327416609af08178ad73b352877e51450790b3 # v6.8
-        with:
-          bundle: rom-converto-${{ matrix.arch }}.flatpak
-          manifest-path: flatpak/${{ env.APP_ID }}.yml
-          arch: ${{ matrix.arch }}
-          branch: stable
-          cache: false
-          upload-artifact: false
+      # The image already ships the GNOME 51 Platform and Sdk. Updating them with
+      # --install-deps-from fails with "Invalid cross-device link" inside the container.
+      - name: Build the bundle
+        env:
+          ARCH: ${{ matrix.arch }}
+        run: |
+          set -euo pipefail
+          xvfb-run --auto-servernum flatpak-builder --disable-rofiles-fuse --force-clean \
+            --arch="$ARCH" --default-branch=stable --repo=repo \
+            builddir "flatpak/$APP_ID.yml"
+          flatpak build-bundle repo "rom-converto-$ARCH.flatpak" "$APP_ID" stable \
+            --arch="$ARCH" --runtime-repo=https://flathub.org/repo/flathub.flatpakrepo
 
       # ldd inside the app sandbox resolves against the Platform runtime, which is all users have.
       - name: Check the bundle launches
