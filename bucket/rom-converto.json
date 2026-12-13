@@ -1,0 +1,13 @@
+{
+    "version": "0.28.0",
+    "description": "Batch ROM converter, compressor, and decryptor (command line)",
+    "homepage": "https://github.com/DevYukine/rom-converto",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/DevYukine/rom-converto/releases/download/v0.28.0/rom-converto-cli-windows-x64.exe#/rom-converto.exe",
+            "hash": "50159d7803486c52c2fe9b7719b2cfb8993c9768e7f22c7e50554cbbd41d9544"
+        }
+    },
+    "bin": "rom-converto.exe"
+}

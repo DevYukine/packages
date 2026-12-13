@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.devyukine.rom-converto</id>
+  <name>rom-converto</name>
+  <summary>Batch ROM converter, compressor, and decryptor</summary>
+  <developer id="io.github.devyukine">
+    <name>DevYukine</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Turn BIN/CUE and ISO files into CHD, GameCube and Wii games into RVZ, Switch NSP into NSZ, and Wii U titles into WUA. Decrypt 3DS ROMs, patch ROMs, and sort a library into per-console folders.</p>
+    <p>Work through whole folders at once and preview every batch before it runs.</p>
+  </description>
+  <launchable type="desktop-id">io.github.devyukine.rom-converto.desktop</launchable>
+  <url type="homepage">https://github.com/DevYukine/rom-converto</url>
+  <url type="bugtracker">https://github.com/DevYukine/rom-converto/issues</url>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.28.0" date="2026-12-10"/>
+    <release version="0.27.0" date="2026-12-07"/>
+  </releases>
+</component>

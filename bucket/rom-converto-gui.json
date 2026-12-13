@@ -1,0 +1,18 @@
+{
+    "version": "0.28.0",
+    "description": "Batch ROM converter, compressor, and decryptor (desktop app)",
+    "homepage": "https://github.com/DevYukine/rom-converto",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/DevYukine/rom-converto/releases/download/v0.28.0/rom-converto-gui-windows-x64.exe#/rom-converto-gui.exe",
+            "hash": "62db1d175f1b69e9cd0846a50e97a3bcba8b38045dad0934c5baebd09e8f9917"
+        }
+    },
+    "shortcuts": [
+        [
+            "rom-converto-gui.exe",
+            "rom-converto"
+        ]
+    ]
+}

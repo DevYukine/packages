@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=rom-converto
+Comment=Convert, compress, decompress, encrypt, and decrypt ROMs
+Exec=rom-converto-gui
+Icon=io.github.devyukine.rom-converto
+Terminal=false
+Categories=Utility;Archiving;
+Keywords=rom;chd;rvz;nsz;convert;compress;
+StartupWMClass=rom-converto-gui

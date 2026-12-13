@@ -1,0 +1,20 @@
+pkgbase = rom-converto-cli-bin
+	pkgdesc = Command line tool for converting, compressing and decrypting ROMs
+	pkgver = 0.28.0
+	pkgrel = 1
+	url = https://github.com/DevYukine/rom-converto
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = rom-converto-cli
+	conflicts = rom-converto-cli
+	options = !strip
+	options = !debug
+	source = LICENSE-0.28.0::https://raw.githubusercontent.com/DevYukine/rom-converto/v0.28.0/LICENSE
+	sha256sums = c6db0be733ae2e329608173d5251633a7714698d034b9f6f7dae42e74e9db7cc
+	source_x86_64 = rom-converto-cli-bin-0.28.0-x86_64::https://github.com/DevYukine/rom-converto/releases/download/v0.28.0/rom-converto-cli-linux-x64-musl
+	sha256sums_x86_64 = 3330a61c39ae2b0018cce95f466b136096c23fbe7806a5747c08e80c537c511d
+	source_aarch64 = rom-converto-cli-bin-0.28.0-aarch64::https://github.com/DevYukine/rom-converto/releases/download/v0.28.0/rom-converto-cli-linux-arm64-musl
+	sha256sums_aarch64 = 5c98c8dfcea668977542e75bf767027a84935c01565826178a5d464a0a4b05e6
+
+pkgname = rom-converto-cli-bin
